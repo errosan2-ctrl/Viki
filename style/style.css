@@ -7,6 +7,41 @@ body {
   padding: 15px;
   margin: 10px;
 }
+.mons{
+    width:600px;
+
+}
+
+.img_table{
+    border: solid lightgrey 3px;
+    border-spacing: 0px;
+    float: right;
+        border: solid 3px lightgray;
+    border-spacing: 0px;
+    width:100px;
+
+  
+
+
+
+}
+
+
+ 
+
+
+th , tr {
+    border: solid 1px lightgray;
+ padding: 10px;
+
+}
+.bors {
+    float: left;
+    border: solid 3px lightgray;
+    border-spacing: 0px;
+
+
+}
 sup {
     font-size:10px;
 }
@@ -17,6 +52,10 @@ sup {
 }
 img {
     border: 1px solid darkred;
+    padding: 10px;
+    float: right;
+     width:800px;
+
 }
 h1 {
     font-style: italic;
@@ -26,7 +65,7 @@ h1 {
 h2 {
     font-size: 20px;
     border-bottom: 2px solid salmon;
-    width: 1050px;
+    width: 600px;
 }
 h3 {
     font-size: 15px;
